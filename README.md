@@ -1,4 +1,4 @@
-<h1 align="center">Aashish aanand</h1>
+<h1 align="center">Ashish anand</h1>
 
 <p align="center">
   Student engineer focused on Full-Stack Development, Backend Engineering, and AI/ML
